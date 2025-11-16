@@ -1,0 +1,95 @@
+/* General Styling */
+body {
+  /* background: #fffaf6; */
+  background:
+    linear-gradient(rgba(50, 50, 50, 0.72), rgba(50, 50, 50, 0.72)),
+    url('../Images/about-images/image1.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+}
+
+/* Main container */
+main .container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+main h1 {
+  color: #d63384;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.date {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  /* margin-bottom: 20px; */
+  background: rgba(200, 162, 200, 0.85); 
+  color: #8a1241;
+  border-radius: 999px;
+  width: fit-content;
+  display: block;
+  margin: auto;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+main h2 {
+  color: #b92b6c;
+  margin-top: 30px;
+}
+
+main h3 {
+  color: #444;
+  margin-top: 20px;
+}
+
+/* Lists */
+main ul {
+  margin: 10px 0 20px 20px;
+}
+
+main ul li {
+  margin-bottom: 8px;
+}
+
+/* Paragraphs */
+main p {
+  margin: 15px 0;
+}
+
+/* Address block */
+address {
+  margin-top: 10px;
+  font-style: normal;
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .container {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,74 @@
+/* compare.css */
+
+body {
+  /* background-color: #fdfdfd; */
+  /* background-color: peachpuff; */
+  background:
+    linear-gradient(rgba(50, 50, 50, 0.72), rgba(50, 50, 50, 0.72)),
+    url('../Images/about-images/image1.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+}
+
+.compare-title {
+    margin: 40px;
+    text-align: center;
+      justify-content: center;
+      /* color: #ce5c78; */
+      color: pink;
+      font-size: 60px;
+      /* color: rgb(240, 229, 229); */
+      text-shadow: 2px 2px 4px skyblue;
+}
+
+/* h2 {
+  font-weight: bold;
+  color: #444;
+} */
+
+table {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th,
+table td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+table tr:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+table td:first-child {
+  font-weight: bold;
+  background: #f1f1f1;
+  color: #333;
+}
+
+.btn-primary {
+    background-color: #c2185b;
+    margin: 30px;
+    border: none;
+    width: 200px;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 18px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #8a1241, #f06292); /* two shades of pink */
+    transform: scale(1.05); /* subtle zoom */
+    color: #fff; /* make sure text stays visible */
+    box-shadow: 3px 3px 5px maroon;
+}

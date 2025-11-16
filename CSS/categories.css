@@ -1,0 +1,125 @@
+body {
+    background: linear-gradient(rgba(30, 30, 30, 0.9), rgba(30, 30, 30, 0.9)), url(../Images/categories-images/catbg3.jpeg);
+
+    /* font-family: 'Poppins', sans-serif; */
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    background-attachment: fixed;
+    /* background-color: #fff8f6; */
+
+    font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+
+}
+
+header {
+    /* background: linear-gradient(to right, #f78da7, #f4c4d7); */
+    background: linear-gradient(rgba(150, 150, 150, 0.7), rgba(150, 150, 150, 0.7)), url('../Images/about-images/css-images.jfif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    height: auto;
+    /* padding: 2rem; */
+    text-align: center;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+  }
+
+.cat-title {
+    margin: 40px;
+    text-align: center;
+      justify-content: center;
+      /* color: #ce5c78; */
+      color: #c2185b;
+      font-size: 60px;
+      /* color: rgb(240, 229, 229); */
+      text-shadow: 2px 2px 4px skyblue;
+}
+
+.cat-p {
+    text-align: center;
+    justify-content: center;
+    color: #c2185b;
+    font-size: 30px;
+    /* font-family: cursive; */
+    font-style: italic;
+    /* color: rgb(247, 237, 237); */
+}
+
+
+.container {
+    margin-top: 30px;
+}
+
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* border: 2px inset navy; */
+}
+
+
+.card:hover {
+    /* transform: translateY(-8px);
+      box-shadow: 5px 8px 5px rgb(159, 189, 26); */
+    transform: translateY(-10px);
+    box-shadow: 0px 12px 30px black;
+}
+
+.card-img-top {
+
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+/* .card:hover .card-img-top {
+      transform: scale(1.05);
+    } */
+
+
+.card-body {
+    padding: 20px;
+    background: #fff;
+}
+
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #c2185b;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+
+.card-text {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+.card .btn-primary {
+    background-color: #c2185b;
+    border: none;
+    width: 120px;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.card .btn-primary:hover {
+    background: linear-gradient(90deg, #8a1241, #f06292); /* two shades of pink */
+    transform: scale(1.05); /* subtle zoom */
+    color: #fff; /* make sure text stays visible */
+    box-shadow: 3px 3px 5px maroon;
+}

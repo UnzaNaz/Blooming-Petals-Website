@@ -1,0 +1,205 @@
+/* body {
+    background: linear-gradient(rgba(30,30,30,0.8), rgba(30,30,30,0.8), url('../Images/allproducts-images/productsbg.jpeg'));
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+} */
+
+body {
+  background: linear-gradient(rgba(50, 50, 50, 0.9), rgba(50, 50, 50, 0.9)), url(../Images/allproducts-images/productsbg.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+}
+
+/* h1{
+    justify-content:center;
+    text-align: center;
+    color: black;
+  } */
+
+header {
+    /* background: linear-gradient(to right, #f78da7, #f4c4d7); */
+    background: linear-gradient(rgba(150, 150, 150, 0.7), rgba(150, 150, 150, 0.7)), url('../Images/about-images/css-images.jfif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    height: auto;
+    /* padding: 2rem; */
+    text-align: center;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.allproducts-title {
+    margin: 40px;
+    text-align: center;
+    justify-content: center;
+    /* color: #ce5c78; */
+    color: #c2185b;
+    font-size: 60px;
+    /* color: rgb(240, 229, 229); */
+    text-shadow: 2px 2px 4px skyblue;
+}
+
+.cat-p {
+    text-align: center;
+    justify-content: center;
+    color: #c2185b;
+    font-size: 30px;
+    /* font-family: cursive; */
+    font-style: italic;
+    /* color: rgb(247, 237, 237); */
+}
+
+
+h2 {
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    /* color: rgba(200,162,200); */
+    color: pink;
+    font-size: 40px;
+    /* text-shadow: 2px 2px 3px lightblue; */
+}
+
+
+.row.g-4 {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* .col-lg-4,
+.col-md-6,
+.col-sm-12 {
+    display: flex;
+} */
+
+
+.container {
+    margin-top: 30px;
+    gap: 40px;
+}
+
+
+.card {
+    border: none;
+    border-radius: 15px;
+    /* width: 350px; */
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* border: 2px inset navy; */
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 12px 30px gray;
+}
+
+.card-img-top {
+
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.card-body {
+    padding: 20px;
+    background: #fff;
+}
+
+
+.card-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #c2185b;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+
+.card-text {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+.card .btn {
+    background-color: #c2185b;
+    margin-top: 20px;
+    border: none;
+    width: 120px;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.card .btn:hover {
+    /* background-color: #9c1347;
+    transform: scale(1.05); */
+    /* background: linear-gradient(90deg, #c2185b, #e96e63); two shades of pink */
+    background: linear-gradient(90deg, #8a1241, #f06292); /* two shades of pink */
+    transform: scale(1.05); /* subtle zoom */
+    color: #fff; /* make sure text stays visible */
+    box-shadow: 3px 3px 5px maroon;
+}
+
+@media (max-width: 850px) {
+  .card {
+    width: 20rem;      /* fixed width */
+    margin: 10px auto; /* center card in row */
+    display: block;    /* ensures it behaves like a block element */
+  }
+
+  /* override bootstrap full width columns */
+  .col-sm-12 {
+    flex: 0 0 auto !important;
+    width: auto !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .card {
+    width: 18rem;      /* fixed width */
+    margin: 10px auto; /* center card in row */
+    display: block;    /* ensures it behaves like a block element */
+  }
+}
+
+.compare-checkbox {
+    transform: scale(1.2);
+    accent-color: #ff6699;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+#compare-btn{
+    position: fixed;
+  top: 15px;
+  right: 20px;
+  background-color: pink;
+  color: #c2185b;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#compare-btn:hover{
+    /* background-color: #a3154a; */
+    background: linear-gradient(90deg, #8a1241, #f06292);
+    color: white;
+    box-shadow: 3px 3px 4px maroon;
+}

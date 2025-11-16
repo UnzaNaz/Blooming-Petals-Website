@@ -1,0 +1,75 @@
+body {
+    background: linear-gradient(rgba(30, 30, 30, 0.9), rgba(30, 30, 30, 0.9)), url(../Images/contact-images/contactbg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+}
+
+header {
+    /* background: linear-gradient(to right, #f78da7, #f4c4d7); */
+    background: linear-gradient(rgba(150, 150, 150, 0.7), rgba(150, 150, 150, 0.7)), url('../Images/about-images/css-images.jfif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    height: auto;
+    /* padding: 2rem; */
+    text-align: center;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-title {
+    margin: 40px;
+    text-align: center;
+    justify-content: center;
+    /* color: #ce5c78; */
+    color: #c2185b;
+    font-size: 60px;
+    /* color: rgb(240, 229, 229); */
+    text-shadow: 2px 2px 4px skyblue;
+}
+
+.cat-p {
+    text-align: center;
+    justify-content: center;
+    color: #c2185b;
+    font-size: 30px;
+    /* font-family: cursive; */
+    font-style: italic;
+    /* color: rgb(247, 237, 237); */
+}
+
+/* Contact Cards */
+.contact-card {
+    background-color: #e1ced3;
+    border-radius: 10px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(100, 100, 100, 0.15);
+}
+
+.form{
+    margin: 50px auto;
+}
+
+.email-link{
+    text-decoration: none;
+    color: lightpink;
+}
+
+.toast{
+    margin-left: 50px;
+}
+
+.accordion-body{
+    background-color: rgb(216, 239, 250);
+}

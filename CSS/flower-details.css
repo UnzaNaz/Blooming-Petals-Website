@@ -1,0 +1,76 @@
+
+
+body {
+  background: linear-gradient(rgba(30, 30, 30, 0.9), rgba(30, 30, 30, 0.9)), url(../Images/flower-details-images/detailsbg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+}
+
+#flowerTitle{
+  color: pink;
+  margin-top: 50px;
+}
+
+#prod-title{
+   color: pink;
+  margin-top: 50px;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 20px;
+
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-img-top {
+  height: 320px;
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  /* object-fit: contain; */
+}
+
+.card-body{
+  font-size: smaller;
+  margin: 5px;
+}
+
+.back-btn {
+  margin: 20px 0;
+  background-color: #c2185b;
+  color: white;
+  border-radius: 30px;
+  padding: 10px;
+}
+
+.back-btn:hover{
+  background: linear-gradient(90deg, #8a1241, #f06292);
+    transform: scale(1.05);
+    color: #fff;
+    box-shadow: 3px 3px 5px gray;
+}
+
+.btn-pink{
+  background-color: #c2185b;
+  color: white;
+  display: block;
+  margin: auto;
+  border-radius: 30px;
+}
+
+.btn-pink:hover{
+  background: linear-gradient(90deg, #8a1241, #f06292);
+  color: white;
+  text-shadow: 3px 3px 4px maroon;
+}

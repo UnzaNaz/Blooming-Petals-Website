@@ -1,0 +1,132 @@
+
+body {
+  background:
+    linear-gradient(rgba(50, 50, 50, 0.72), rgba(50, 50, 50, 0.72)),
+    url('../Images/about-images/image1.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  /* font-weight: ; */
+  font-style: normal;
+}
+
+/* Headings */
+main h1 {
+  color: #d63384;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.date {
+  text-align: center;
+  font-size: 18px;
+  /* color: #777; */
+  /* margin-bottom: 40px; */
+  background: rgba(200, 162, 200, 0.85); 
+  color: #8a1241;
+  border-radius: 999px;
+  width: fit-content;
+  display: block;
+  margin: auto;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+/* Hero */
+/* .terms-hero {
+  padding: 2.5rem 0 1.25rem;
+}
+
+.terms-title {
+  color: #c2185b; 
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(135, 206, 235, 0.7); 
+  margin-bottom: .25rem;
+}
+
+.terms-subtitle {
+  color: #fdf8fa;
+  font-style: italic;
+  margin-bottom: .5rem;
+}
+
+
+.effective-date {
+  display: inline-block;
+  background: rgba(200, 162, 200, 0.85); 
+  color: #8a1241;
+  border-radius: 999px;
+  padding: .35rem .9rem;
+  font-size: .95rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,.1);
+} */
+
+/* Main card */
+.terms-card {
+  max-width: 950px;
+  background: rgba(255, 250, 252, 0.95); /* very light pink/white */
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 10px 24px rgba(0,0,0,.18);
+}
+
+/* Section spacing */
+.tc-section {
+  margin-top: 1.25rem;
+}
+
+.tc-section h2 {
+  color: #c2185b;
+  font-weight: 700;
+  margin-bottom: .5rem;
+}
+
+.tc-section ul {
+  margin: .25rem 0 0 0;
+  padding-left: 1.15rem;
+}
+
+.tc-section li {
+  margin-bottom: .35rem;
+  color: #333;
+}
+
+/* Divider */
+.soft-divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    rgba(194, 24, 91, 0),
+    rgba(194, 24, 91, .35),
+    rgba(194, 24, 91, 0)
+  );
+  margin: 1.25rem 0;
+}
+
+/* Links inside main card */
+.terms-card a {
+  color: #8a1241;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(138, 18, 65, .4);
+}
+
+.terms-card a:hover {
+  color: #c2185b;
+  border-bottom-color: rgba(194, 24, 91, .7);
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  .terms-card {
+    padding: 1.25rem;
+    margin: 0 .75rem;
+  }
+  .terms-title {
+    font-size: 1.8rem;
+  }
+}
